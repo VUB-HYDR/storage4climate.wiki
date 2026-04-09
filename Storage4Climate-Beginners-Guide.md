@@ -59,17 +59,17 @@ The Storage4Climate consortium consists of multiple research groups across Belgi
 ## 3. Platforms & Useful Links
 
 - 🔧 Dashboard for setting up tunnels  
-  - *Dashboard – HPC UGent*  
+  - [Dashboard – HPC UGent](https://tier1.hpc.ugent.be/pun/sys/dashboard/)
 
 - 📚 Tier-1 Documentation (Hortense)  
-  - *HPC-UGent — VSC documentation*  
+  - [HPC-UGent — VSC documentation](https://docs.vscentrum.be/gent/tier1_hortense.html) 
 
 - 💬 Storage4Climate Teams  
-  - *(Add Teams link here)*  
+  - [Storage4Climate ](https://teams.microsoft.com/l/team/19%3AvRg22FhSEJrAO1gI0x6v_i_qTFHOJIJhipTHPP0pQdQ1%40thread.tacv2/conversations?groupId=bbe6aaf8-47ca-4391-9df0-bd360e7f9252&tenantId=3973589b-9e40-4eb5-800e-b0b6383d1621) 
 
 - 💻 Storage4Climate GitHub Repository  
-  - https://github.com/VUB-HYDR/storage4climate  
+  - [storage4climate](https://github.com/VUB-HYDR/storage4climate)
  
-     - Resource usage monitoring scripts & figures  
-     - Wiki documentation  
-     - ERA5 download and processing scripts  
+     - [Resource usage monitoring scripts & figures ](https://github.com/VUB-HYDR/storage4climate/tree/main/check_resource_usage) 
+     - [ERA5 download and processing scripts](https://github.com/VUB-HYDR/storage4climate/tree/main/download_scripts_era5)
+     - Wiki 
