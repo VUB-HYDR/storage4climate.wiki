@@ -1,4 +1,4 @@
-*Please add your vsc numbers here below*
+*Please add your vsc number here below*
 
 | VSC number | Name                | Affiliation                                  |
 |------------|---------------------|----------------------------------------------|
