@@ -1,5 +1,3 @@
-# 🌍 Storage4Climate — Beginner’s Guide
-
 ## 1. Getting Access
 
 - Request a VSC account  
