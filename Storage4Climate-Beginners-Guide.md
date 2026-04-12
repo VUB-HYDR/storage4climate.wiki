@@ -1,9 +1,10 @@
-## 1. Getting Access
+## 1. Getting Started
 
-- Request a VSC account  
-- Request access to relevant project pages/accounts  
-- ...
-
+- Get a [VSC-account](https://docs.vscentrum.be/accounts/vsc_account.html).
+- Request access to relevant project pages and groups
+- (Optional, but recommended) Follow the [Linux-intro training](https://hpcleuven.github.io/Linux-intro), look at the [training schedule](https://www.vscentrum.be/vsctraining).
+- (Optional, but recommended) Follow the [HPC-intro training](https://hpcleuven.github.io/HPC-intro), look at the [training schedule](https://www.vscentrum.be/vsctraining).
+- Follow the [Tutorial](Tutorial).
 
 ## 2. Storage4Climate: What it is and what it is not
 
