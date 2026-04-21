@@ -69,11 +69,10 @@ When running GUI apps on the cluster, the graphical output needs to be "forwarde
 ssh -X tier1
 ```
 
->>> [!note]
-macOS does not come with a built-in X-server. Also on Windows, you will have to install one except if you use WSL or MobaXterm. We recommend:
-- macOS: [XQuartz](https://www.xquartz.org/)
-- Windows: [VcXsrv](https://vcxsrv.com/)
->>>
+> [!NOTE]
+> macOS does not come with a built-in X-server. Also on Windows, you will have to install one except if you use WSL or MobaXterm. We recommend:
+> - macOS: [XQuartz](https://www.xquartz.org/)
+> - Windows: [VcXsrv](https://vcxsrv.com/)
 
 ---
 
