@@ -2,7 +2,7 @@
 title: HPC tutorial
 ---
 
->>> [!note] Audience
+>>> [!NOTE] Audience
 First-time HPC users with a basic grasp of HPC + Linux.
 >>>
 
