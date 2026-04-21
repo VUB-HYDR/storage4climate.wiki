@@ -1,6 +1,5 @@
->>> [!NOTE]
-First-time HPC users with a basic grasp of HPC + Linux.
->>>
+> [!NOTE]
+> **Audience**: First-time HPC users with a basic grasp of HPC + Linux.
 
 # Before you start
 
@@ -21,11 +20,10 @@ First-time HPC users with a basic grasp of HPC + Linux.
 - **VSC account**: If needed, request a [VSC-account](https://docs.vscentrum.be/accounts/vsc_account.html).
 - If you are completely new to HPC and Linux, it is recommended to first follow the [Linux-intro training](https://hpcleuven.github.io/Linux-intro) and [HPC-intro training](https://hpcleuven.github.io/HPC-intro). Have a look at the [training schedule](https://www.vscentrum.be/vsctraining).
 
->>> [!warning]
-- **Do not run heavy computations on login nodes.** Use SLURM interactive or batch jobs.
-- **Do not store large data in your home directory**. It is small and your account might get locked.
-- **Do not share credentials** like private SSH keys and passwords.
->>>
+> [!WARNING]
+> - **Do not run heavy computations on login nodes.** Use SLURM interactive or batch jobs.
+> - **Do not store large data in your home directory**. It is small and your account might get locked.
+> - **Do not share credentials** like private SSH keys and passwords.
 
 ---
 
@@ -60,9 +58,8 @@ Now connect:
 ssh tier1
 ```
 
->>> [!important] Checkpoint
-You can log in on the cluster.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: You can log in on the cluster.
 
 ## X-forwarding for GUI apps
 
@@ -103,9 +100,8 @@ whoami                         # print your user name
 - Here you can choose: *Cluster*, *Time*, *Account*, ... . Simply accept the defaults and press <kbd>Launch</kbd>.
 - Wait till the session starts and click <kbd>Launch Cluster Desktop</kbd>.
 
->>> [!important] Checkpoint
-You can open a file manager and a terminal inside the Desktop session.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: You can open a file manager and a terminal inside the Desktop session.
 
 ---
 
@@ -141,9 +137,8 @@ mkdir -p $VSC_DATA/hpc-tutorial        # make a directory
 cd $VSC_DATA/hpc-tutorial              # move into it
 ```
 
->>> [!note]
-The weird notation you see here involving the `$` character means: substitute `$SOME_VAR` with the value stored in the variable named `SOME_VAR`. In this case `VSC_DATA` is a variable that contains a path to a personal storage location that you have access too. More on this later.
->>>
+> [!NOTE]
+> The weird notation you see here involving the `$` character means: substitute `$SOME_VAR` with the value stored in the variable named `SOME_VAR`. In this case `VSC_DATA` is a variable that contains a path to a personal storage location that you have access too. More on this later.
 
 ## Copy and move
 
@@ -152,9 +147,8 @@ cp /etc/hosts ./hosts.copy     # copy file /etc/hosts to hosts.copy inside your 
 mv hosts.copy hosts.moved      # move (in this case: rename) hosts.copy to hosts.moved
 ```
 
->>> [!important] Checkpoint
-Run `ls -l` and confirm the file exists with the new name.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: Run `ls -l` and confirm the file exists with the new name.
 
 ## Understand the cluster filesystem
 
@@ -164,9 +158,8 @@ Personal storage:
 - `$VSC_DATA`: bigger, still slow (remote file system), backed up, for data and software
 - `$VSC_SCRATCH_PROJECTS_BASE/2022_200`: very big (though very full), fast, shared project space for data and software
 
->>> [!important] Checkpoint
-Run `my_dodrio_quota` to discover the storage quota for your home and the project folder.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: Run `my_dodrio_quota` to discover the storage quota for your home and the project folder.
 
 ---
 
@@ -188,13 +181,11 @@ From a terminal on your **local machine**:
   scp tier1:$VSC_DATA/hpc-tutorial/hosts.moved ./downloaded_hosts
   ```
 
->>> [!important] Checkpoint
-Confirm with `ls` locally and on the cluster.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: Confirm with `ls` locally and on the cluster.
 
->>> [!tip]
-For large transfers, `rsync` is more efficient.
->>>
+> [!TIP]
+> For large transfers, `rsync` is more efficient.
 
 ## Transfer via OnDemand
 
@@ -202,9 +193,8 @@ In OnDemand:
 - Open **Files → $VSC_DATA**.
 - Upload/download using the UI inside `$VSC_DATA/hpc-tutorial`.
 
->>> [!important] Checkpoint
-Upload a file and verify it appears in `$VSC_DATA/hpc-tutorial`.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: Upload a file and verify it appears in `$VSC_DATA/hpc-tutorial`.
 
 ---
 
@@ -232,9 +222,8 @@ Other essential commands:
 - `/some_word`: search for `some_word`
 - <kbd>n</kbd>: search for next match
 
->>> [!important] Checkpoint
-Run `cat notes.txt` to print the contents of the file to the terminal.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: Run `cat notes.txt` to print the contents of the file to the terminal.
 
 ---
 
@@ -254,9 +243,8 @@ module list                    # list loaded modules
 module purge                   # unload all modules
 ```
 
->>> [!important] Checkpoint
-`module list` shows `ncview` loaded.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: `module list` shows `ncview` loaded.
 
 ## View a NetCDF file with `ncview`
 
@@ -283,9 +271,8 @@ module load ncview
 ncview /data/leuven/314/vsc31497/software/src/HPC/support.wiki/extpar_2024.nc
 ```
 
->>> [!important] Checkpoint
-The `ncview` window opens and displays variables.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: The `ncview` window opens and displays variables.
 
 ---
 
@@ -314,9 +301,8 @@ scancel <jobid>                         # cancel a job
 - Check the balance of the accounts you can use on [Tier-1 project resources](https://resapp.hpc.ugent.be/):
 - Specifying an **account** (using `-A <ACCOUNT>`) is obligatory when launching SLURM jobs.
 
->>> [!important] Checkpoint
-Indentify an account you can charge.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: Identify an account you can charge.
 
 ## Start an interactive job
 
@@ -325,13 +311,11 @@ Run:
 srun -A <ACCOUNT> -p debug_milan_rhel9 -t 00:10:00 --pty bash -l
 ```
 
->>> [!note]
-The compute nodes are distributed over several "partitions". A partition is a collection of nodes of a certain type (CPU/GPU/memory/...) and with a specific purpose (interactive/batch). Specifying the partition is done through `-p <PARTITION>`.
->>>
+> [!NOTE]
+> The compute nodes are distributed over several "partitions". A partition is a collection of nodes of a certain type (CPU/GPU/memory/...) and with a specific purpose (interactive/batch). Specifying the partition is done through `-p <PARTITION>`.
 
->>> [!tip]
-Running jobs on the **debug_milan_rhel9** partition does not consume any credits.
->>>
+> [!TIP]
+> Running jobs on the **debug_milan_rhel9** partition does not consume any credits.
 
 Once the interactive session starts, you can run commands on the allocated compute node:
 ```bash
@@ -340,9 +324,8 @@ whoami
 pwd
 ```
 
->>> [!important] Checkpoint
-`hostname -f` should show a compute node name (not the login node).
->>>
+> [!IMPORTANT]
+> **Checkpoint**: `hostname -f` should show a compute node name (not the login node).
 
 Exit the interactive session:
 
@@ -350,9 +333,8 @@ Exit the interactive session:
 exit
 ```
 
->>> [!tip]
-To exit a session you can also use <kbd>Ctrl</kbd>+<kbd>D</kbd>.
->>>
+> [!TIP]
+> To exit a session you can also use <kbd>Ctrl</kbd>+<kbd>D</kbd>.
 
 ## Submit a simple batch job script
 
@@ -401,9 +383,8 @@ ls -l
 cat hello_<JOBID>.out
 ```
 
->>> [!important] Checkpoint
-Output file exists and contains a compute node hostname.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: Output file exists and contains a compute node hostname.
 
 ---
 
@@ -422,13 +403,11 @@ Install:
 - Choose `tier1` (from your `~/.ssh/config`) or add a new host.
 - VS Code will open a new window connected to the cluster (login node).
 
->>> [!important] Checkpoint
-The lower-left green indicator shows an SSH connection.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: The lower-left green indicator shows an SSH connection.
 
->>> [!note]
-To get VS Code running on a compute node (e.g., when you'd like to work on a heavy Jupyter notebook) you have two options: either use the OnDemand VS Code app (easiest) or start a VS Code Tunnel on a compute node (e.g., through OnDemand) to which your local VS Code can then connect. This is out-of-scope of this tutorial though.
->>>
+> [!NOTE]
+> To get VS Code running on a compute node (e.g., when you'd like to work on a heavy Jupyter notebook) you have two options: either use the OnDemand VS Code app (easiest) or start a VS Code Tunnel on a compute node (e.g., through OnDemand) to which your local VS Code can then connect. This is out-of-scope of this tutorial though.
 
 ## Create a small project on the cluster
 
@@ -452,9 +431,8 @@ python compute.py --help
 python compute.py --n 5
 ```
 
->>> [!important] Checkpoint
-The script runs and is able to print the factorial.
->>>
+> [!IMPORTANT]
+> **Checkpoint**: The script runs and is able to print the factorial.
 
 ---
 
