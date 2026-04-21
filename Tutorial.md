@@ -2,9 +2,8 @@
 title: HPC tutorial
 ---
 
->>> [!NOTE] Audience
-First-time HPC users with a basic grasp of HPC + Linux.
->>>
+> [!note] Audience
+> First-time HPC users with a basic grasp of HPC + Linux.
 
 # Before you start
 
