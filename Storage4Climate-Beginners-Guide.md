@@ -1,4 +1,4 @@
-## 1. Getting Started
+# 1. Getting Started
 
 - Get a [VSC-account](https://docs.vscentrum.be/accounts/vsc_account.html).
 - Request access to relevant project pages and groups
@@ -6,7 +6,7 @@
 - (Optional, but recommended) Follow the [HPC-intro training](https://hpcleuven.github.io/HPC-intro), look at the [training schedule](https://www.vscentrum.be/vsctraining).
 - Follow the [Tutorial](Tutorial).
 
-## 2. Storage4Climate: What it is and what it is not
+# 2. Storage4Climate: What it is and what it is not
 
 *<Add a short summary sentence here explaining the purpose of Storage4Climate (e.g., shared infrastructure for climate data storage and compute within the consortium).>*
 
@@ -50,15 +50,39 @@ The Storage4Climate consortium consists of multiple research groups across Belgi
 
 ## 2.4 External Storage: Tier-1 Data aka iRODS aka ManGO
 
-- VSC provides [Tier-1 Data](https://docs.vscentrum.be/data/tier1data/introduction.html) for active research data. [ManGO](https://mango.vscentrum.be/) is the web portal for browsing the data and [iRODS](https://irods.org/) is the underlying technology that makes it happen.
-- There is a clear directory structure that mimics the structure on the cluster's project scratch. [TODO]: explain this a bit in more detail.
-- There are multiple ways to access and transfer your data to and from Tier-1 Data. The choice of the right tool depends very much on your use-case.
-  - [Globus](https://www.globus.org) is arguably the easiest to use and provides robust transfer, sharing and search capabilities for **cluster storage** and **external storage**. Use the [Globus Web App](https://app.globus.org) or learn to programmatically use the [Globus CLI](https://docs.vscentrum.be/globus/cli.html) or [Globus Python SDK](https://docs.vscentrum.be/globus/python_sdk.html). It is usually fast, very robust, easy to use, but lacks the possibility of handling meta-data.
-  - Globus is a high level tool. Closer to the underlying iRODS machinery are the [iRODS specific clients](https://docs.vscentrum.be/data/tier1data/clients.html). They are usually the fastest option, can handle meta-data, but are less robust and usually more difficult to use.
-  - Probably the easiest way to access Tier-1 Data from the cluster is by *mounting* it. Your data will become accessible via the Linux file tree. No need to adapt your workflow when working on data that is on Tier-1 Data. But beware, when needing the entire contents of a file, it is much slower than the above options. When needing only small parts of a file (e.g., meta-data, one variable out of many in a NetCDF file, ...) it can be very fast though and even much faster than the above options.
+### Purpose
 
+VSC provides [Tier-1 Data](https://docs.vscentrum.be/data/tier1data/introduction.html) for active research data. [ManGO](https://mango.vscentrum.be/) is the web portal for browsing the data and [iRODS](https://irods.org/) is the underlying technology that makes it happen.
 
-## 3. Platforms & Useful Links
+### Directory Structure
+There is a clear directory structure that mimics the structure on the cluster's project scratch. [TODO]: explain this a bit in more detail.
+
+### Access and Transfers
+
+There are multiple ways to access and transfer your data to and from Tier-1 Data. The choice of the right tool depends very much on your use-case.
+- [Globus](https://www.globus.org) is arguably the easiest to use and provides robust transfer, sharing and search capabilities for cluster storage and external storage. Use the [Globus Web App](https://app.globus.org) or learn to programmatically use the [Globus CLI](https://docs.vscentrum.be/globus/cli.html) or [Globus Python SDK](https://docs.vscentrum.be/globus/python_sdk.html). It is usually fast, very robust, easy to use, but lacks the possibility of handling meta-data.
+- Globus is a high level tool. Closer to the underlying iRODS machinery are the [iRODS specific clients](https://docs.vscentrum.be/data/tier1data/clients.html). They are usually the fastest option, can handle meta-data, but are less robust and usually more difficult to use.
+- Probably the easiest way to access Tier-1 Data from the cluster is by **mounting** it. Your data will become accessible through the Linux file tree. No need to adapt your workflow when working on data that is on Tier-1 Data. But beware, when needing the entire contents of a file, it is much slower than the above options. When needing only small parts of a file (e.g., meta-data, one variable out of many in a NetCDF file, ...) it can be very fast though and even much faster than the above options.
+
+### Mount
+
+To install:
+```bash
+cd ~/.local/bin
+ln -s /data/leuven/314/vsc31497/software/prg/irodsfs/irodsfs
+ln -s /data/leuven/314/vsc31497/software/prg/irodsfs-pool/irodsfs-pool
+ln -s /data/leuven/314/vsc31497/software/src/HPC/tools/stable/utils/irods-fsmnt
+```
+
+Make sure `~/.local/bin` is in your `$PATH`.
+
+Usage:
+- Log in to ManGO from the cluster by following the instructions on [How to connect](https://mango.vscentrum.be/data-platform/connection-info).
+- Start mount: run `irods-fsmnt start`.
+- Stop mount: run `irods-fsmnt stop`.
+- The mount runs with some default options, see help menu to see how to override the defaults: run 'irods-fsmnt`.
+
+# 3. Platforms & Useful Links
 
 - 🔧 Dashboard for setting up tunnels  
   - [Dashboard – HPC UGent](https://tier1.hpc.ugent.be/pun/sys/dashboard/)
