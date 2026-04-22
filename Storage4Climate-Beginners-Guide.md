@@ -78,7 +78,7 @@ Make sure `~/.local/bin` is in your `$PATH`.
 
 Usage:
 - Log in to ManGO from the cluster by following the instructions on [How to connect](https://mango.vscentrum.be/data-platform/connection-info).
-- Start mount: run `irods-fsmnt start`.
+- Start mount: run `irods-fsmnt start`. Tier-1 Data will now be accessible through `/tmp/$USER/mnt/irods`.
 - Stop mount: run `irods-fsmnt stop`.
 - The mount runs with some default options, see help menu to see how to override the defaults: run 'irods-fsmnt`.
 
