@@ -5,7 +5,7 @@
 
 ## Learning goals
 
-- **SSH** into the cluster from a terminal.
+- **SSH** into the cluster using SSH keys.
 - Use **OnDemand** to open a Desktop session and an interactive shell.
 - Navigate Linux filesystem and use basic commands (`pwd`, `ls`, `cd`, `cp`, `mv`).
 - Transfer files to/from the cluster using **scp** and via **OnDemand**.
@@ -40,6 +40,23 @@
 ### macOS / Linux
 
 Use terminal + `ssh`.
+
+## Generate an SSH key pair
+
+On your **local machine**:
+```bash
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_tier1 -C "VSC - Tier-1"
+```
+
+When prompted for a passphrase: for security reasons, please set one.
+
+Now, upload the public part `~/.ssh/id_rsa_tier1.pub` of the key pair to the [VSC account page](https://account.vscentrum.be/).
+
+(Optional, but recommended) Add the key to your SSH agent so that you do not have to re-enter your passphrase each time you are using your key:
+
+```bash
+ssh-add ~/.ssh/id_rsa_tier1
+```
 
 ## Set up an SSH config
 
