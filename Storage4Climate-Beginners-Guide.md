@@ -64,7 +64,7 @@ There are multiple ways to access and transfer your data to and from Tier-1 Data
 - Globus is a high level tool. Closer to the underlying iRODS machinery are the [iRODS specific clients](https://docs.vscentrum.be/data/tier1data/clients.html). They are usually the fastest option, can handle meta-data, but are less robust and usually more difficult to use.
 - Probably the easiest way to access Tier-1 Data from the cluster is by **mounting** it (see below for instruction on how). Your data will become accessible through the Linux file tree. No need to adapt your workflow when working on data that is on Tier-1 Data. But beware, when needing the entire contents of a file, it is much slower than the above options. When needing only small parts of a file (e.g., meta-data, one variable out of many in a NetCDF file, ...) it can be very fast though and even much faster than the above options.
 
-### Mounting
+### Mounting (read-only)
 
 To install:
 ```bash
