@@ -81,7 +81,7 @@ Usage:
 - Start mount: run `irods-fsmnt start`. Tier-1 Data will now be accessible through `/tmp/$USER/mnt/irods`.
 - Stop mount: run `irods-fsmnt stop`.
 - The mount runs with some default options, see help menu to see how to override the defaults: run `irods-fsmnt`.
-- The mount will, by default, run with caching enabled, meaning that if you access the same part of a file multiple times, it will only be downloaded once. In some cases, though, you might not want that (there is some overhead). You can turn it off by adding the `--no-pool` option, i.e., start the mount with: `irods-fsmnt start --no-pool`.
+- The mount will, by default, run with caching enabled, meaning that if you access the same part of a file multiple times, it will only be downloaded once. In some cases, though, you might not want that (there is some overhead). You can turn it off by adding the `--no-pool` option when starting the mount: `irods-fsmnt start --no-pool`.
 
 # 3. Platforms & Useful Links
 
