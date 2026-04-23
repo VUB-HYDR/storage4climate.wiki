@@ -71,7 +71,7 @@ To install:
 cd ~/.local/bin
 ln -s /dodrio/scratch/projects/2022_200/software/prg/RDM/irodsfs/irodsfs
 ln -s /dodrio/scratch/projects/2022_200/software/prg/RDM/irodsfs-pool/irodsfs-pool
-ln -s /dodrio/scratch/projects/2022_200/software/prg/RDM/iron/iron
+ln -s /dodrio/scratch/projects/2022_200/software/src/HPC/tools/utils/irods-fsmnt
 ```
 
 Make sure `~/.local/bin` is in your `$PATH`.
