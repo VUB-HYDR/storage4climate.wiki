@@ -69,9 +69,9 @@ There are multiple ways to access and transfer your data to and from Tier-1 Data
 To install:
 ```bash
 cd ~/.local/bin
-ln -s /data/leuven/314/vsc31497/software/prg/irodsfs/irodsfs
-ln -s /data/leuven/314/vsc31497/software/prg/irodsfs-pool/irodsfs-pool
-ln -s /data/leuven/314/vsc31497/software/src/HPC/tools/stable/utils/irods-fsmnt
+ln -s /dodrio/scratch/projects/2022_200/software/prg/RDM/irodsfs/irodsfs
+ln -s /dodrio/scratch/projects/2022_200/software/prg/RDM/irodsfs-pool/irodsfs-pool
+ln -s /dodrio/scratch/projects/2022_200/software/prg/RDM/iron/iron
 ```
 
 Make sure `~/.local/bin` is in your `$PATH`.
