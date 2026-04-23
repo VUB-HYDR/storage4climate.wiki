@@ -84,7 +84,7 @@ Usage:
 - The mount will, by default, run with caching enabled, meaning that if you access the same part of a file multiple times, it will only be downloaded once. In some cases, though, you might not want that (there is some overhead). You can turn it off by adding the `--no-pool` option when starting the mount: `irods-fsmnt start --no-pool`.
 
 > [!NOTE]
-> On a login node, the mount will stay active and is shared across separate login session. 
+> On a login node, the mount will stay active and is shared across separate login sessions. 
 
 # 3. Platforms & Useful Links
 
