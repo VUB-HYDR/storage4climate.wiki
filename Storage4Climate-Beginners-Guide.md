@@ -22,7 +22,7 @@ The Storage4Climate consortium consists of multiple research groups across Belgi
 | 2022_202       | RCS         | KU Leuven       | Nicole van Lipzig      | Inne Vanderkelen      |
 | 2022_203       | RSDA        | KU Leuven       | Gabrielle De Lannoy    | Jonas Mortelmans      |
 | 2022_204       | H_CEL       | UGent           | Diego Miralles         | Damián Insua-Costa    |
-| 2022_205       | RMIB-UGENT  | RMI & UGent     | Piet Termonia          | Kobe Vandelanotte     |
+| 2022_205       | RMIB-UGENT  | RMI & UGent     | Kwinten van Weverberg  | Kobe Vandelanotte     |
 | 2022_206       | BGLACIER    | VUB             | Harry Zekollari        | Paul Muñoz            |
 
 
