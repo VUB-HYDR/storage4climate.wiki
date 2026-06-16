@@ -10,6 +10,7 @@
 | vsc11006   | Paul Muñoz          | BCLIMATE (VUB)                               |
 | vsc10951   | Shannon de Roos     | BCLIMATE (VUB)                               |
 | vsc11084   | Greta Shum          | BCLIMATE (VUB)                               |
+| vsc43003   | Sara Top            | ALARO (UGent)                                |
 | vsc45263   | Wout Dewettinck     | ALARO (UGent)                                |
 | vsc46613   | Amber Jacobs        | ALARO (UGent)                                |
 | vsc46032   | Kobe Vandelanotte   | ALARO (RMIB-UGent)                           |
