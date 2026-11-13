@@ -19,3 +19,4 @@
 | vsc33669   | Louise Busschaert   | RSDA (KU Leuven)                             |
 | vsc33651   | Jonas Mortelmans    | RSDA (KU Leuven)                             |
 | vsc31497   | Samuel Corveleyn    | RCS & RSDA (KU Leuven)                       |
+| vsc11581   | Jonathan R. Buzan   | BCLIMATE (VUB)                               |
